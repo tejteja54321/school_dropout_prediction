@@ -12,6 +12,10 @@
 <p align="center">
   <img src="screenshots/homepage.png" alt="AI Movie Recommendation System Home" width="100%">
 </p>
+
+<p align="center">
+  <img src="screenshots/demo.gif" width="100%">
+</p>
 ## 📖 Overview
 
 Student dropout is one of the major challenges faced by educational institutions worldwide. Early identification of students at risk enables institutions to provide timely academic interventions, improve retention rates, and enhance overall educational outcomes.
